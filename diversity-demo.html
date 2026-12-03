@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Text Diversity Explorer · Yuri Bizzoni</title><link rel="stylesheet" href="style.css"><style>textarea{width:100%;min-height:180px;padding:12px;font:inherit;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:8px}button{cursor:pointer;border:0;font:inherit}table{width:100%;border-collapse:collapse}td,th{text-align:left;padding:9px;border-bottom:1px solid var(--line)}label{display:block;font-weight:600;margin:12px 0 4px}</style></head>
+<body><header class="site-header"><div class="wrap"><a class="brand" href="index.html">Yuri Bizzoni</a><nav><ul><li><a href="services.html">Tools &amp; consulting</a></li><li><a href="contact.html">Contact</a></li></ul></nav></div></header>
+<main class="wrap"><p class="tagline">Experimental tool · v0.1</p><h1>Text Diversity Explorer</h1><p>Compare two collections of generated text. Enter one document per line. All computations run locally in your browser; the page makes no requests to an analysis server.</p>
+<label for="a">Collection A</label><textarea id="a">A fox crossed the snowy field.
+The fox crossed the snowy field.
+A fox walked across the snowy field.</textarea>
+<label for="b">Collection B</label><textarea id="b">A fox crossed the snowy field.
+A musician played an unfamiliar melody.
+The sailors watched a distant storm.</textarea>
+<button id="run" class="button">Compare collections</button>
+<p id="error" role="alert"></p><section id="results" aria-live="polite"></section>
+<h2>What this measures</h2><p>Mean pairwise cosine distance between normalized bag-of-word count vectors (0 = identical distributions; 1 = no shared words). Exact duplicate fraction counts documents beyond the first identical token sequence. This is a transparent lexical baseline, not semantic diversity or a validated creativity score. Results depend on language, topic, length and sample size. Use matched prompts and sample sizes for meaningful comparisons.</p><p>For a research-led evaluation with embeddings, balanced sampling and uncertainty estimates, <a href="services.html">explore consulting</a>.</p></main>
+<script>
+"use strict";
+function tokens(s){return s.toLowerCase().normalize("NFKC").match(/[\p{L}\p{N}]+/gu)||[]}
+function counts(ts){const m=new Map();for(const t of ts)m.set(t,(m.get(t)||0)+1);return m}
+function distance(a,b){let dot=0,aa=0,bb=0;for(const [t,n] of a){aa+=n*n;dot+=n*(b.get(t)||0)}for(const n of b.values())bb+=n*n;return Math.max(0,Math.min(1,1-dot/Math.sqrt(aa*bb)))}
+function analyze(s){const docs=s.split(/\r?\n/).map(tokens).filter(t=>t.length);if(docs.length<2||docs.length>500)throw Error("Each collection needs 2–500 nonempty documents.");const maps=docs.map(counts);let sum=0,n=0;for(let i=0;i<maps.length;i++)for(let j=i+1;j<maps.length;j++){sum+=distance(maps[i],maps[j]);n++}return [docs.length,docs.reduce((a,t)=>a+t.length,0)/docs.length,sum/n,1-new Set(docs.map(t=>t.join(" "))).size/docs.length]}
+function run(){const out=document.getElementById("results"),err=document.getElementById("error");out.replaceChildren();err.textContent="";try{const a=analyze(document.getElementById("a").value),b=analyze(document.getElementById("b").value);const table=document.createElement("table");const head=table.createTHead().insertRow();for(const label of ["Metric","A","B"]){const th=document.createElement("th");th.textContent=label;head.append(th)}const body=table.createTBody();["Documents","Mean tokens","Mean pairwise distance","Exact duplicate fraction"].forEach((label,i)=>{const row=body.insertRow();for(const value of [label,...[a,b].map(x=>i===0?String(x[i]):i===3?(x[i]*100).toFixed(1)+"%":x[i].toFixed(3))])row.insertCell().textContent=value});out.append(table)}catch(e){err.textContent=e.message}}
+document.getElementById("run").addEventListener("click",run);run();
+</script></body></html>
