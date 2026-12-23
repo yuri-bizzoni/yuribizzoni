@@ -28,6 +28,45 @@ Due piccoli giochi da aprire con il telefono, inquadrando il QR code. Girano tut
 | 5 nov. · alberi | [Sei tu l'albero di decisione](https://yuri-bizzoni.github.io/yuribizzoni/ml-humanities/gioco/) | Collodi o Manzoni? Costruisci una regola con una soglia; il capitolo più felice di Pinocchio | `slides/Slide_QR_gioco.pptx` |
 | 9 nov. · SVM | [Sei tu la SVM](https://yuri-bizzoni.github.io/yuribizzoni/ml-humanities/gioco-svm/) | Traccia il confine tra Inferno e Paradiso; il peso delle parole; una SVM vera che attribuisce le tue frasi felici | `slides/Slide_QR_gioco_svm.pptx` |
 
+## Slide e materiali delle lezioni
+
+Le slide in PDF sono raccolte nella cartella `slides/`:
+
+| Lezione | Slide e materiali |
+|---|---|
+| 2 nov. · Introduzione | [Prima lezione ML & IA (Azzurro)](slides/Lezione_0_Prima_lezione_ML_AI.pdf) · [Introduzione 2 nov.](slides/Prima_lezione_ML_AI_Tor_Vergata_2026-11-02.pdf) · [ML per le scienze umane](slides/Lezione_01_Machine_learning_per_le_scienze_umane.pdf) |
+| 4 nov. · Lezione 1 | [La regressione lineare](slides/Lezione%201%20-%20La%20Regressione%20Lineare.pdf) · [Regressione logistica](slides/Lezione%201%20-%20regressione_logistica.pdf) · [Regressione logistica nel dettaglio](slides/regressione_logistica_nel_dettaglio.pdf) |
+| 5 nov. · Lezione 2 | [Alberi e parole](slides/Lezione_02_alberi_e_parole.pdf) · [Alberi decisionali — sfida](slides/Lezione_2_Alberi_Decisionali_Sfida.pdf) · [Regressione lineare](slides/Lezione_2_Regressione_Lineare.pdf) · [Regressione lineare passo passo](slides/Regressione_lineare_passopasso_2026.pdf) |
+| 9 nov. · Lezione 3 | [Imparare dagli esempi (SVM)](slides/Lezione_03_imparare_dagli_esempi.pdf) · [Decision trees recap](slides/decision-trees-recap.pdf) |
+| 11 nov. · Lezione 4 | [Misurare il risultato](slides/Lezione_04_misurare_il_risultato.pdf) · [PAC Learning](slides/Lezione_4_PAC_Learning.pdf) · [Perplessità e creatività](slides/Lezione_04_perplessita_e_creativita.pdf) · [Esempi progetti Modulo 1](slides/Lezione_04_esempi_progetti_prima_fase_ML.pdf) |
+| 12 nov. · Lezione 5 | [L'AI come assistente (k-means)](slides/Lezione_05_ai_assistente_kmeans.pdf) · [Gioco TF-IDF a 3 squadre](slides/Lezione_05_Gioco_TFIDF_3_squadre.pdf) |
+| 16 nov. · Lezione 6 | [Significato e similarità](slides/Lezione_06_significato_similarita.pdf) · [Distributional semantics](slides/Distributional%20semantics%20the%20company%20words%20keep.pdf) · [Recap Python: conta felici](slides/Recap_Python_conta_felici.pdf) |
+| 18 nov. · Lezione 7 | [Creatività, ironia e bias](slides/Lezione_07_creativita_ironia_bias.pdf) · [Il sottosopra delle parole (Procruste)](slides/Lezione_07_Il_sottosopra_delle_parole.pdf) |
+| 19 nov. · Lezione 8 | [Il nostro esperimento](slides/Lezione_08_il_nostro_esperimento.pdf) · [Modelli di lingua](slides/Lezione_08_Slides_modelli_lingua.pdf) · [L'Inferno del Transformer (demo interattiva)](https://yuri-bizzoni.github.io/yuribizzoni/ml-humanities/L_Inferno_del_Transformer.html) · [PENPAL — Analisi studenti](https://yuri-bizzoni.github.io/yuribizzoni/ml-humanities/PENPAL-Analisi-Studenti.html) |
+| 20 nov. · Lezione 9 | [Modelli di lingua e progetti](slides/Lezione_09_Modelli_di_lingua_e_progetti.pdf) · [Tre progetti-tipo](slides/Lezione_09_Progetti_tipo.pdf) · [Probabilmente, approssimativamente felici](slides/Lezione_09_Probabilmente_approssimativamente_felici.pdf) · [Che cosa rende bello un verso](slides/Lezione_09_Che_cosa_rende_bello_un_verso.pdf) · [Scheda di lettura](slides/Lezione_09_Felicita_Scheda_di_lettura.pdf) |
+
+## Laboratori extra
+
+Notebook supplementari usati in aula o proposti come approfondimento (cartella `extra/`):
+
+| Laboratorio | Notebook | Colab |
+|---|---|---|
+| Diario della felicità (regressione logistica) | [diario_felicita.ipynb](extra/diario_felicita.ipynb) | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yuri-bizzoni/yuribizzoni/blob/main/ml-humanities/extra/diario_felicita.ipynb) |
+| Piccolo laboratorio Python (`conta_felici_v1`) | [Laboratorio_Python_conta_felici.ipynb](extra/Laboratorio_Python_conta_felici.ipynb) | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yuri-bizzoni/yuribizzoni/blob/main/ml-humanities/extra/Laboratorio_Python_conta_felici.ipynb) |
+| Parole nello spazio: laboratorio Word2Vec | [Word2Vec_Spazi_Semantici_Laboratorio_Tor_Vergata.ipynb](extra/Word2Vec_Spazi_Semantici_Laboratorio_Tor_Vergata.ipynb) | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yuri-bizzoni/yuribizzoni/blob/main/ml-humanities/extra/Word2Vec_Spazi_Semantici_Laboratorio_Tor_Vergata.ipynb) |
+| Modelli di lingua: laboratorio piccolo e completo | [Laboratorio_modelli_di_lingua_Tor_Vergata.ipynb](extra/Laboratorio_modelli_di_lingua_Tor_Vergata.ipynb) | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yuri-bizzoni/yuribizzoni/blob/main/ml-humanities/extra/Laboratorio_modelli_di_lingua_Tor_Vergata.ipynb) |
+| Ripasso guidato: uno spazio semantico, cinque algoritmi | [Ripasso_semantica_supervised_unsupervised_Tor_Vergata.ipynb](extra/Ripasso_semantica_supervised_unsupervised_Tor_Vergata.ipynb) | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yuri-bizzoni/yuribizzoni/blob/main/ml-humanities/extra/Ripasso_semantica_supervised_unsupervised_Tor_Vergata.ipynb) |
+| Classificazione del linguaggio depressivo (regressione logistica) | [01_Classificazione_linguaggio_depressivo.ipynb](extra/01_Classificazione_linguaggio_depressivo.ipynb) | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yuri-bizzoni/yuribizzoni/blob/main/ml-humanities/extra/01_Classificazione_linguaggio_depressivo.ipynb) |
+| Alice e la macchina delle tre parole (trigrammi) | [02_Alice_generatore_trigrammi.ipynb](extra/02_Alice_generatore_trigrammi.ipynb) | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yuri-bizzoni/yuribizzoni/blob/main/ml-humanities/extra/02_Alice_generatore_trigrammi.ipynb) |
+| Tre domande sulla felicità (HappyDB) | [Felicita-in-tre-domande.ipynb](extra/Felicita-in-tre-domande.ipynb) | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yuri-bizzoni/yuribizzoni/blob/main/ml-humanities/extra/Felicita-in-tre-domande.ipynb) |
+| Felicità tra le righe (Jane Austen) | [Felicita.ipynb](extra/Felicita.ipynb) | [![Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/yuri-bizzoni/yuribizzoni/blob/main/ml-humanities/extra/Felicita.ipynb) |
+
+## Programma ufficiale ed esame
+
+- [Programma ufficiale (A.A. 2026/27)](esame/Programma_ufficiale_ML_and_AI_2026-27.pdf)
+- [Modalità d'esame (6 CFU / 12 CFU)](esame/Modalita_esame_ML_IA_Tor_Vergata_2026-27.pdf)
+- [Bibliografia d'esame e capitoli da studiare](esame/Testi_esame_capitoli_ML_Tor_Vergata.pdf)
+
 ## Come usare i notebook
 
 **Su Google Colab (consigliato in aula).** Cliccate sul bottone *Open in Colab* della lezione. La prima cella del notebook
@@ -51,6 +90,11 @@ La cella di preparazione trova da sola la cartella `data/`.
 ml-humanities/
 ├── lessons/        9 notebook, uno per lezione
 ├── solutions/      le soluzioni degli esercizi
+├── slides/         slide PDF delle lezioni e QR dei giochi in aula
+├── extra/          laboratori supplementari e piccoli dataset di appoggio
+├── esame/          programma ufficiale, modalità e bibliografia d'esame
+├── gioco/          gioco in classe sugli alberi di decisione
+├── gioco-svm/      gioco in classe sulle SVM
 ├── data/           i testi e le tabelle del corso (vedi data/README.md)
 └── requirements.txt
 ```
